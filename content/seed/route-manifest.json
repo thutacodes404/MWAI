@@ -1,0 +1,412 @@
+[
+  {
+    "path": "/",
+    "template": "H",
+    "contentId": "home",
+    "title": "Myanmar World Telecom",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/solutions",
+    "template": "L",
+    "contentId": "solutions",
+    "title": "Solutions",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/products",
+    "template": "L",
+    "contentId": "products",
+    "title": "Products",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries",
+    "template": "L",
+    "contentId": "industries",
+    "title": "Industries",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/capabilities",
+    "template": "L",
+    "contentId": "capabilities",
+    "title": "Our Capabilities",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/resources",
+    "template": "L",
+    "contentId": "resources",
+    "title": "Resources",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/about",
+    "template": "L",
+    "contentId": "about",
+    "title": "About Us",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/solutions/enterprise-ai",
+    "template": "S",
+    "contentId": "solutions-enterprise-ai",
+    "title": "Enterprise AI",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/solutions/data-engineering-analytics",
+    "template": "S",
+    "contentId": "solutions-data-engineering-analytics",
+    "title": "Data Engineering & Analytics",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/solutions/cloud-data-centre",
+    "template": "S",
+    "contentId": "solutions-cloud-data-centre",
+    "title": "Cloud & Data Centre",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/solutions/enterprise-connectivity",
+    "template": "S",
+    "contentId": "solutions-enterprise-connectivity",
+    "title": "Enterprise Connectivity",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/solutions/managed-it-security",
+    "template": "S",
+    "contentId": "solutions-managed-it-security",
+    "title": "Managed IT & Security",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/solutions/business-continuity",
+    "template": "S",
+    "contentId": "solutions-business-continuity",
+    "title": "Business Continuity",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/products/world-enterprise-ai",
+    "template": "P",
+    "contentId": "products-world-enterprise-ai",
+    "title": "World Enterprise AI",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/products/world-knowledge-ai",
+    "template": "P",
+    "contentId": "products-world-knowledge-ai",
+    "title": "World Knowledge AI",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/products/world-bizserver",
+    "template": "P",
+    "contentId": "products-world-bizserver",
+    "title": "World BizServer",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/products/co-location-plus",
+    "template": "P",
+    "contentId": "products-co-location-plus",
+    "title": "Co-Location Plus",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/products/web-host-pro",
+    "template": "P",
+    "contentId": "products-web-host-pro",
+    "title": "Web-Host Pro",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/products/virtual-it-department",
+    "template": "P",
+    "contentId": "products-virtual-it-department",
+    "title": "Virtual IT Department",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries/banking-financial-services",
+    "template": "I",
+    "contentId": "industries-banking-financial-services",
+    "title": "Banking & Financial Services",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries/telecommunications",
+    "template": "I",
+    "contentId": "industries-telecommunications",
+    "title": "Telecommunications",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries/education",
+    "template": "I",
+    "contentId": "industries-education",
+    "title": "Education",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries/healthcare",
+    "template": "I",
+    "contentId": "industries-healthcare",
+    "title": "Healthcare",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries/manufacturing",
+    "template": "I",
+    "contentId": "industries-manufacturing",
+    "title": "Manufacturing",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries/retail-distribution",
+    "template": "I",
+    "contentId": "industries-retail-distribution",
+    "title": "Retail & Distribution",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries/public-sector",
+    "template": "I",
+    "contentId": "industries-public-sector",
+    "title": "Public Sector",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/industries/smes",
+    "template": "I",
+    "contentId": "industries-smes",
+    "title": "SMEs",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/capabilities/ai-engineering",
+    "template": "C",
+    "contentId": "capabilities-ai-engineering",
+    "title": "AI Engineering",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/capabilities/data-engineering",
+    "template": "C",
+    "contentId": "capabilities-data-engineering",
+    "title": "Data Engineering",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/capabilities/cloud-engineering",
+    "template": "C",
+    "contentId": "capabilities-cloud-engineering",
+    "title": "Cloud Engineering",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/capabilities/systems-integration",
+    "template": "C",
+    "contentId": "capabilities-systems-integration",
+    "title": "Systems Integration",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/capabilities/network-infrastructure",
+    "template": "C",
+    "contentId": "capabilities-network-infrastructure",
+    "title": "Network Infrastructure",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/capabilities/ai-innovation-lab",
+    "template": "C",
+    "contentId": "capabilities-ai-innovation-lab",
+    "title": "AI Innovation Lab",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/resources/case-studies",
+    "template": "R",
+    "contentId": "resources-case-studies",
+    "title": "Case Studies",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/resources/technology-insights",
+    "template": "R",
+    "contentId": "resources-technology-insights",
+    "title": "Technology Insights",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/resources/solution-demonstrations",
+    "template": "R",
+    "contentId": "resources-solution-demonstrations",
+    "title": "Solution Demonstrations",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/about/corporate-profile",
+    "template": "A",
+    "contentId": "about-corporate-profile",
+    "title": "Corporate Profile",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/about/infrastructure",
+    "template": "A",
+    "contentId": "about-infrastructure",
+    "title": "Infrastructure",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/about/engineering-teams",
+    "template": "A",
+    "contentId": "about-engineering-teams",
+    "title": "Our Engineering Teams",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/about/careers",
+    "template": "A",
+    "contentId": "about-careers",
+    "title": "Careers",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  },
+  {
+    "path": "/about/contact-us",
+    "template": "A",
+    "contentId": "about-contact-us",
+    "title": "Contact Us",
+    "status": "staged",
+    "metadataComplete": true,
+    "owner": "Unassigned — confirm with content governance",
+    "testResult": "Covered by route and content-model tests"
+  }
+]
