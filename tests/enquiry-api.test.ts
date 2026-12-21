@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { handleEnquiryPost } from "@/app/api/v1/enquiries/route";
+import { handleEnquiryPost } from "@/lib/enquiry-handler";
 
 const payload = {
   company: "Example Co",

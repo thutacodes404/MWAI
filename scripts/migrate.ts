@@ -8,9 +8,15 @@ async function main() {
 
   const pool = new Pool({ connectionString: process.env.DATABASE_URL });
   try {
-    const migration = readFileSync(resolve("infra/migrations/001_enquiries.sql"), "utf8");
-    await pool.query(migration);
-    console.log("Applied enquiry storage migration.");
+    const migrations = [
+      ["infra/migrations/001_enquiries.sql", "enquiry storage"],
+      ["infra/migrations/002_users_display_name.sql", "legacy CMS user names"]
+    ] as const;
+
+    for (const [file, label] of migrations) {
+      await pool.query(readFileSync(resolve(file), "utf8"));
+      console.log(`Applied ${label} migration.`);
+    }
   } finally {
     await pool.end();
   }

@@ -4,6 +4,23 @@ import type { EnquiryInput, EnquiryReceipt } from "@/lib/enquiry";
 
 let pool: Pool | undefined;
 
+export type EnquiryAdminRecord = {
+  id: string;
+  company: string;
+  industry: string;
+  name: string;
+  jobTitle: string;
+  workEmail: string;
+  phone: string;
+  preferredContact: string;
+  serviceInterest: string;
+  requirement: string;
+  sourcePage: string;
+  receivedAt: Date;
+  deliveryStatus: "pending" | "sent" | "retry" | "failed" | null;
+  deliveryAttempts: number | null;
+};
+
 function getPool(): Pool {
   const connectionString = process.env.DATABASE_URL;
   if (!connectionString) throw new Error("Enquiry storage is not configured.");
@@ -15,6 +32,31 @@ function getPool(): Pool {
     ssl: process.env.NODE_ENV === "production" ? { rejectUnauthorized: true } : undefined
   });
   return pool;
+}
+
+export async function listRecentEnquiries(): Promise<EnquiryAdminRecord[]> {
+  const result = await getPool().query<EnquiryAdminRecord>(
+    `SELECT
+      e.id,
+      e.company,
+      e.industry,
+      e.name,
+      e.job_title AS "jobTitle",
+      e.work_email AS "workEmail",
+      e.phone,
+      e.preferred_contact AS "preferredContact",
+      e.service_interest AS "serviceInterest",
+      e.requirement,
+      e.source_page AS "sourcePage",
+      e.received_at AS "receivedAt",
+      j.status AS "deliveryStatus",
+      j.attempts AS "deliveryAttempts"
+     FROM enquiries e
+     LEFT JOIN enquiry_delivery_jobs j ON j.enquiry_id = e.id
+     ORDER BY e.received_at DESC
+     LIMIT 100`
+  );
+  return result.rows;
 }
 
 export async function receiveEnquiry(input: EnquiryInput, idempotencyKey: string): Promise<EnquiryReceipt> {

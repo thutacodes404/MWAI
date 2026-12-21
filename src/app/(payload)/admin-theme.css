@@ -1,0 +1,91 @@
+html[data-theme="light"] {
+  --color-base-0: #ffffff;
+  --color-base-50: #f5f8fa;
+  --color-base-100: #eaf3f7;
+  --color-base-150: #dce8ee;
+  --color-base-200: #c9d7e1;
+  --color-base-250: #b7c8d3;
+  --color-base-300: #a5b8c5;
+  --color-base-350: #91a7b5;
+  --color-base-400: #7d96a6;
+  --color-base-450: #698596;
+  --color-base-500: #526779;
+  --color-base-550: #465d70;
+  --color-base-600: #3b5267;
+  --color-base-650: #31495f;
+  --color-base-700: #25394c;
+  --color-base-750: #1c3147;
+  --color-base-800: #0d2742;
+  --color-base-850: #0b223b;
+  --color-base-900: #071d33;
+  --color-base-950: #041728;
+  --color-base-1000: #03101e;
+
+  --color-success-50: #f0faf8;
+  --color-success-100: #e0f4f1;
+  --color-success-150: #c8ebe6;
+  --color-success-200: #ade0da;
+  --color-success-250: #8bd2ca;
+  --color-success-300: #69c2b9;
+  --color-success-350: #4ab0a7;
+  --color-success-400: #319c96;
+  --color-success-450: #218c88;
+  --color-success-500: #137d83;
+  --color-success-550: #116f75;
+  --color-success-600: #0f6469;
+  --color-success-650: #0d5a60;
+  --color-success-700: #0c4e55;
+  --color-success-750: #0a444b;
+  --color-success-800: #093a40;
+  --color-success-850: #082e33;
+  --color-success-900: #062429;
+  --color-success-950: #031719;
+
+  --color-blue-50: #f0f7fb;
+  --color-blue-100: #e2eff7;
+  --color-blue-150: #cde3f0;
+  --color-blue-200: #b4d6e8;
+  --color-blue-250: #93c2db;
+  --color-blue-300: #75aecf;
+  --color-blue-350: #599bc1;
+  --color-blue-400: #3e86b0;
+  --color-blue-450: #2775a3;
+  --color-blue-500: #175b8c;
+  --color-blue-550: #144f7d;
+  --color-blue-600: #124671;
+  --color-blue-650: #103d65;
+  --color-blue-700: #0d3557;
+  --color-blue-750: #0a2e4c;
+  --color-blue-800: #082842;
+  --color-blue-850: #071f35;
+  --color-blue-900: #05192a;
+  --color-blue-950: #03111d;
+
+  --theme-bg: #f5f8fa;
+  --theme-input-bg: #ffffff;
+  --theme-text: #0d2742;
+  --theme-border-color: #dce8ee;
+  --font-body: Inter, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --style-radius-m: 6px;
+  --style-radius-l: 10px;
+}
+
+html[data-theme="light"] .nav {
+  border-right: 1px solid #dce8ee;
+  background: #ffffff;
+}
+
+html[data-theme="light"] .app-header {
+  border-bottom: 1px solid #dce8ee;
+  background: #ffffff;
+}
+
+html[data-theme="light"] .nav-group__toggle:hover,
+html[data-theme="light"] .nav-group__toggle:focus-visible {
+  color: #137d83;
+}
+
+html[data-theme="light"] ::selection {
+  color: #071d33;
+  background: #b8ece5;
+}

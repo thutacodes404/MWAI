@@ -36,10 +36,20 @@
     "readiness": {
       "serviceStatus": "staged-for-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=home&source=%2F",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -74,10 +84,20 @@
     "readiness": {
       "serviceStatus": "staged-for-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=solutions&source=%2Fsolutions",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [
       "/solutions/enterprise-ai",
@@ -118,10 +138,20 @@
     "readiness": {
       "serviceStatus": "staged-for-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=products&source=%2Fproducts",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [
       "/products/world-enterprise-ai",
@@ -162,10 +192,20 @@
     "readiness": {
       "serviceStatus": "staged-for-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries&source=%2Findustries",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [
       "/industries/banking-financial-services",
@@ -208,10 +248,20 @@
     "readiness": {
       "serviceStatus": "staged-for-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=capabilities&source=%2Fcapabilities",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [
       "/capabilities/ai-engineering",
@@ -252,10 +302,20 @@
     "readiness": {
       "serviceStatus": "staged-for-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=resources&source=%2Fresources",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [
       "/resources/case-studies",
@@ -293,10 +353,20 @@
     "readiness": {
       "serviceStatus": "staged-for-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=about&source=%2Fabout",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [
       "/about/corporate-profile",
@@ -355,10 +425,20 @@
     "readiness": {
       "serviceStatus": "demo-led",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=solutions-enterprise-ai&source=%2Fsolutions%2Fenterprise-ai",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -413,10 +493,20 @@
     "readiness": {
       "serviceStatus": "pilot",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=solutions-data-engineering-analytics&source=%2Fsolutions%2Fdata-engineering-analytics",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -471,10 +561,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=solutions-cloud-data-centre&source=%2Fsolutions%2Fcloud-data-centre",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -529,10 +629,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=solutions-enterprise-connectivity&source=%2Fsolutions%2Fenterprise-connectivity",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -587,10 +697,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=solutions-managed-it-security&source=%2Fsolutions%2Fmanaged-it-security",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -645,10 +765,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=solutions-business-continuity&source=%2Fsolutions%2Fbusiness-continuity",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -703,10 +833,20 @@
     "readiness": {
       "serviceStatus": "demo-led",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=products-world-enterprise-ai&source=%2Fproducts%2Fworld-enterprise-ai",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -761,10 +901,20 @@
     "readiness": {
       "serviceStatus": "demo-led",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=products-world-knowledge-ai&source=%2Fproducts%2Fworld-knowledge-ai",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -819,10 +969,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=products-world-bizserver&source=%2Fproducts%2Fworld-bizserver",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -877,10 +1037,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=products-co-location-plus&source=%2Fproducts%2Fco-location-plus",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -935,10 +1105,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=products-web-host-pro&source=%2Fproducts%2Fweb-host-pro",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -993,10 +1173,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=products-virtual-it-department&source=%2Fproducts%2Fvirtual-it-department",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1051,10 +1241,20 @@
     "readiness": {
       "serviceStatus": "consultative",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries-banking-financial-services&source=%2Findustries%2Fbanking-financial-services",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1109,10 +1309,20 @@
     "readiness": {
       "serviceStatus": "consultative",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries-telecommunications&source=%2Findustries%2Ftelecommunications",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1167,10 +1377,20 @@
     "readiness": {
       "serviceStatus": "consultative",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries-education&source=%2Findustries%2Feducation",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1225,10 +1445,20 @@
     "readiness": {
       "serviceStatus": "consultative",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries-healthcare&source=%2Findustries%2Fhealthcare",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1283,10 +1513,20 @@
     "readiness": {
       "serviceStatus": "consultative",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries-manufacturing&source=%2Findustries%2Fmanufacturing",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1341,10 +1581,20 @@
     "readiness": {
       "serviceStatus": "consultative",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries-retail-distribution&source=%2Findustries%2Fretail-distribution",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1399,10 +1649,20 @@
     "readiness": {
       "serviceStatus": "consultative",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries-public-sector&source=%2Findustries%2Fpublic-sector",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1457,10 +1717,20 @@
     "readiness": {
       "serviceStatus": "consultative",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=industries-smes&source=%2Findustries%2Fsmes",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1515,10 +1785,20 @@
     "readiness": {
       "serviceStatus": "demo-led",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=capabilities-ai-engineering&source=%2Fcapabilities%2Fai-engineering",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1573,10 +1853,20 @@
     "readiness": {
       "serviceStatus": "pilot",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=capabilities-data-engineering&source=%2Fcapabilities%2Fdata-engineering",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1631,10 +1921,20 @@
     "readiness": {
       "serviceStatus": "developing",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=capabilities-cloud-engineering&source=%2Fcapabilities%2Fcloud-engineering",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1689,10 +1989,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=capabilities-systems-integration&source=%2Fcapabilities%2Fsystems-integration",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1747,10 +2057,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=capabilities-network-infrastructure&source=%2Fcapabilities%2Fnetwork-infrastructure",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1805,10 +2125,20 @@
     "readiness": {
       "serviceStatus": "research-prototype",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=capabilities-ai-innovation-lab&source=%2Fcapabilities%2Fai-innovation-lab",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1863,10 +2193,20 @@
     "readiness": {
       "serviceStatus": "evidence-led",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=resources-case-studies&source=%2Fresources%2Fcase-studies",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1920,10 +2260,20 @@
     "readiness": {
       "serviceStatus": "editorial",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=resources-technology-insights&source=%2Fresources%2Ftechnology-insights",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -1977,10 +2327,20 @@
     "readiness": {
       "serviceStatus": "demo-led",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=resources-solution-demonstrations&source=%2Fresources%2Fsolution-demonstrations",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -2035,10 +2395,20 @@
     "readiness": {
       "serviceStatus": "corporate-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=about-corporate-profile&source=%2Fabout%2Fcorporate-profile",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -2093,10 +2463,20 @@
     "readiness": {
       "serviceStatus": "assessment",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=about-infrastructure&source=%2Fabout%2Finfrastructure",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -2151,10 +2531,20 @@
     "readiness": {
       "serviceStatus": "corporate-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=about-engineering-teams&source=%2Fabout%2Fengineering-teams",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -2209,10 +2599,20 @@
     "readiness": {
       "serviceStatus": "corporate-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/careers#current-opportunities",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [
@@ -2266,10 +2666,20 @@
     "readiness": {
       "serviceStatus": "corporate-review",
       "evidenceRefs": [],
+      "contentOwner": "Unassigned",
       "technicalOwner": "Unassigned",
+      "technicalReviewer": "Unassigned",
+      "bdReviewer": "Unassigned",
       "commercialApproval": false,
+      "imageryPermission": "pending",
+      "seoComplete": false,
+      "ctaDestination": "/about/contact-us?interest=about-contact-us&source=%2Fabout%2Fcontact-us",
+      "crmTestResult": "pending",
+      "issueOwner": "Unassigned",
+      "publisherApproval": false,
       "reviewedAt": null,
-      "reviewDueAt": null
+      "reviewDueAt": null,
+      "signedOffAt": null
     },
     "cardPaths": [],
     "relatedPaths": [

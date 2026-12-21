@@ -1,9 +1,14 @@
+import { notFound } from "next/navigation";
+import { isContentPathPublic, isContentPathIndexable } from "@/lib/release";
+
 export const metadata = {
   title: "Privacy Notice – Myanmar World Telecom",
-  description: "Privacy notice publication status for Myanmar World Telecom."
+  description: "Privacy notice publication status for Myanmar World Telecom.",
+  robots: { index: isContentPathIndexable("/privacy"), follow: true }
 };
 
 export default function PrivacyPage() {
+  if (!isContentPathPublic("/privacy")) notFound();
   return (
     <section className="legal-page wrap">
       <span className="eyebrow">Legal information</span>

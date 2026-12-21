@@ -7,17 +7,24 @@ import { navigation } from "@/lib/content";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [openNavigationGroup, setOpenNavigationGroup] = useState<string | null>(null);
   const pathname = usePathname();
 
   useEffect(() => {
     function closeOnEscape(event: KeyboardEvent) {
-      if (event.key === "Escape") setMenuOpen(false);
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        setOpenNavigationGroup(null);
+      }
     }
     window.addEventListener("keydown", closeOnEscape);
     return () => window.removeEventListener("keydown", closeOnEscape);
   }, []);
 
-  useEffect(() => setMenuOpen(false), [pathname]);
+  useEffect(() => {
+    setMenuOpen(false);
+    setOpenNavigationGroup(null);
+  }, [pathname]);
 
   return (
     <header className="site-header">
@@ -31,7 +38,10 @@ export function Header() {
           aria-expanded={menuOpen}
           aria-controls="primary-navigation"
           aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
-          onClick={() => setMenuOpen((open) => !open)}
+          onClick={() => {
+            setMenuOpen((open) => !open);
+            setOpenNavigationGroup(null);
+          }}
         >
           <span className={menuOpen ? "menu-lines is-open" : "menu-lines"} aria-hidden="true"><i /><i /></span>
         </button>
@@ -39,14 +49,22 @@ export function Header() {
           <ul className="navigation-groups">
             {navigation.map((group) => (
               <li key={group.path} className="navigation-group">
-                <details className="nav-details">
-                  <summary aria-current={pathname === group.path ? "page" : undefined}>{group.title}<span aria-hidden="true" className="chevron">⌄</span></summary>
+                <details className="nav-details" open={openNavigationGroup === group.path}>
+                  <summary
+                    aria-current={pathname === group.path ? "page" : undefined}
+                    onClick={(event) => {
+                      event.preventDefault();
+                      setOpenNavigationGroup((current) => current === group.path ? null : group.path);
+                    }}
+                  >
+                    {group.title}<span aria-hidden="true" className="chevron">⌄</span>
+                  </summary>
                   <div className="nav-panel">
-                    <Link className="nav-all" href={group.path}>{`Explore ${group.title}`}<span aria-hidden="true">→</span></Link>
+                    <Link className="nav-all" href={group.path} onClick={() => setOpenNavigationGroup(null)}>{`Explore ${group.title}`}<span aria-hidden="true">→</span></Link>
                     <ul>
                       {group.children.map((child) => (
                         <li key={child.path}>
-                          <Link href={child.path} aria-current={pathname === child.path ? "page" : undefined}>{child.title}</Link>
+                          <Link href={child.path} aria-current={pathname === child.path ? "page" : undefined} onClick={() => setOpenNavigationGroup(null)}>{child.title}</Link>
                         </li>
                       ))}
                     </ul>

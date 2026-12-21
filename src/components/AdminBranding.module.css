@@ -1,0 +1,29 @@
+.mark {
+  display: block;
+  width: 36px;
+  height: 36px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #0d2742;
+}
+
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  color: #0d2742;
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.15;
+}
+
+.wordmark strong {
+  color: #137d83;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}

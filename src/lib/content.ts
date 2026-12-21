@@ -27,6 +27,7 @@ export const pageSchema = z.object({
   title: z.string().min(2),
   seoTitle: z.string().min(5).max(70),
   description: z.string().min(30).max(180),
+  canonicalOverride: z.string().url().nullable().optional(),
   headline: z.string().min(5),
   intro: z.string().min(20),
   maturity: maturitySchema,

@@ -1,9 +1,14 @@
+import { notFound } from "next/navigation";
+import { isContentPathPublic, isContentPathIndexable } from "@/lib/release";
+
 export const metadata = {
   title: "Terms of Use – Myanmar World Telecom",
-  description: "Terms of use publication status for Myanmar World Telecom."
+  description: "Terms of use publication status for Myanmar World Telecom.",
+  robots: { index: isContentPathIndexable("/terms"), follow: true }
 };
 
 export default function TermsPage() {
+  if (!isContentPathPublic("/terms")) notFound();
   return (
     <section className="legal-page wrap">
       <span className="eyebrow">Legal information</span>

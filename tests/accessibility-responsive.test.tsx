@@ -38,7 +38,7 @@ describe("accessibility and responsive requirements", () => {
   });
 
   it("includes mobile widths down to 320px, visible keyboard focus and reduced-motion handling", () => {
-    const css = readFileSync(resolve("src/app/globals.css"), "utf8");
+    const css = readFileSync(resolve("src/app/(site)/globals.css"), "utf8");
     expect(css).toContain(":focus-visible");
     expect(css).toContain("@media (max-width: 760px)");
     expect(css).toContain("@media (max-width: 520px)");
