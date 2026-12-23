@@ -92,7 +92,7 @@ export async function handleEnquiryPost(
     if (error instanceof IdempotencyConflictError) {
       return NextResponse.json({ message: "This form submission changed. Refresh the page and submit it again." }, { status: 409 });
     }
-    console.error("Enquiry receipt could not be stored.");
+    console.error("Enquiry receipt could not be stored:", error);
     return NextResponse.json(
       { message: "We could not submit your enquiry. Your details have not been confirmed as received; please try again later." },
       { status: 503, headers: { "Retry-After": "60" } }

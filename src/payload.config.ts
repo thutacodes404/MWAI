@@ -46,6 +46,11 @@ export default buildConfig({
       views: {
         dashboard: {
           Component: "/components/AdminDashboard"
+        },
+        enquiries: {
+          Component: "/components/AdminEnquiriesView",
+          path: "/enquiries",
+          exact: true
         }
       }
     },
@@ -60,7 +65,7 @@ export default buildConfig({
     pool: {
       connectionString: process.env.DATABASE_URL
     },
-    push: process.env.NODE_ENV === "development"
+    push: false
   }),
   graphQL: {
     disable: true

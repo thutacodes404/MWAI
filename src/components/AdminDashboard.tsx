@@ -51,7 +51,7 @@ export default function AdminDashboard({
       category: "Business development",
       title: "Enquiry inbox",
       description: "Review customer requests submitted through the Myanmar World website.",
-      href: "/staff/enquiries",
+      href: "/admin/enquiries",
       action: "View enquiries"
     });
   }
