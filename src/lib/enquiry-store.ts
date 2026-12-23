@@ -29,7 +29,10 @@ function getPool(): Pool {
     max: 5,
     idleTimeoutMillis: 10_000,
     connectionTimeoutMillis: 3_000,
-    ssl: process.env.NODE_ENV === "production" ? { rejectUnauthorized: true } : undefined
+    // ssl: process.env.NODE_ENV === "production" ? { rejectUnauthorized: true } : undefined
+    ssl: process.env.DATABASE_SSL === "true"
+  ? { rejectUnauthorized: true }
+  : undefined
   });
   return pool;
 }
