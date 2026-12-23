@@ -49,6 +49,18 @@ const industryOptions = [
 
 type FormStatus = "idle" | "pending" | "success" | "error";
 
+function createIdempotencyKey(): string {
+  if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
+    return crypto.randomUUID();
+  }
+
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (character) => {
+    const random = Math.floor(Math.random() * 16);
+    const value = character === "x" ? random : (random & 0x3) | 0x8;
+    return value.toString(16);
+  });
+}
+
 export function EnquiryForm() {
   const [values, setValues] = useState<FormValues>(emptyValues);
   const [status, setStatus] = useState<FormStatus>("idle");
@@ -100,7 +112,7 @@ export function EnquiryForm() {
 
     setErrors({});
     setStatus("pending");
-    const key = idempotencyKey || crypto.randomUUID();
+    const key = idempotencyKey || createIdempotencyKey();
     setIdempotencyKey(key);
     try {
       const response = await fetch("/api/v1/enquiries", {
